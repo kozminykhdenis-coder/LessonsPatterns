@@ -5,5 +5,6 @@ public class AdapterExample {
         EuropeanSocket europeanSocket = new EuropeanSocket();
         USASocket usaSocket = new SocketAdapter(europeanSocket);
         usaSocket.deliverPower();
+        System.out.println("adapter)");
     }
 }
